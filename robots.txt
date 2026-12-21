@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahoneymoney2027.github.io/clover-equipment/sitemap.xml
