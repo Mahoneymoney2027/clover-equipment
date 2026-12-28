@@ -66,6 +66,6 @@
     var body=['Name: '+v('s-name'),'Company: '+v('s-company'),'Email: '+v('s-email'),'Phone: '+v('s-phone'),
       'Build Type: '+v('s-type'),'Container Size: '+(sizeEl?sizeEl.value:'Not specified'),'Delivery Location: '+v('s-loc'),
       'Required Modifications: '+(mods.length?mods.join(', '):'None selected'),'','Notes:',v('s-details')].join('\n');
-    window.location.href='mailto:johnathan@littlearrowenterprisesllc.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+    window.location.href='mailto:sales@cloverequipmentllc.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
   });}
 })();
